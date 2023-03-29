@@ -18,7 +18,7 @@ This is the structure followed using JSON format:
           {
             "author":"webId of the person who comments",
             "comment":"I've been there with my dog !",
-            "date": "1679832611",//timesamp of the comment
+            "date": "1679832611",//timestamp of the comment
           },
           (..more comments)
          ],
