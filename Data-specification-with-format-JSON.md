@@ -29,12 +29,19 @@ This is the structure followed using JSON format:
             "date": "1679832611",//timesamp of the comment
           }
         ],
-        "date": "timestamp of the time the user placed the pin/landmark..."
+        "pictures":[
+          {
+            "author":"webId of the person who take the photo",
+            "pictureUrl":"pictures's URL",
+	  },
+          (..more pictures)
         ],
-        (..more locations)
-      }
-    (..more maps)
-    }  
-  ]
+        "date": "timestamp of the time the user placed the pin/landmark..."
+     ],
+    (..more locations)
+   },
+   (..more maps)
+  }  
+ ]
 }
 ````
