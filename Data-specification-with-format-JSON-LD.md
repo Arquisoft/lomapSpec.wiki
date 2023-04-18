@@ -2,6 +2,8 @@
 
 This is the structure followed when using JSON-LD format and Schema:
 
+## Structure
+
 ```json
 {
   "@context": "https://schema.org",
@@ -58,5 +60,15 @@ This is the structure followed when using JSON-LD format and Schema:
   ]
 }
 ```
+
+## Used Schema Types
+
+1. [Map](https://schema.org/Map)
+2. [Person](https://schema.org/Person)
+3. [Place](https://schema.org/Place)
+4. [GeoCoordinates](https://schema.org/GeoCoordinates)
+5. [Review](https://schema.org/Review)
+6. [Rating](https://schema.org/Rating)
+7. [ImageObject](https://schema.org/ImageObject)
 
 [©Arquisoft - UNIOVI](https://arquisoft.github.io/)
