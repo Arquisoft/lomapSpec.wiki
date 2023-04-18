@@ -70,5 +70,3 @@ This is the structure followed when using JSON-LD format and Schema:
 5. [Review](https://schema.org/Review)
 6. [Rating](https://schema.org/Rating)
 7. [ImageObject](https://schema.org/ImageObject)
-
-[©Arquisoft - UNIOVI](https://arquisoft.github.io/)
