@@ -24,11 +24,8 @@ This is the structure followed when using JSON-LD format and Schema:
         "identifier": "_WebId_"
       },
       "additionalType": "_Marker-Category_",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "43.35302550278352",
-        "longitude": "-5.849442050492078"
-      },
+      "latitude": "43.35302550278352",
+      "longitude": "-5.849442050492078",
       "description": "_Marker-Description_",
       "review": [
         {
