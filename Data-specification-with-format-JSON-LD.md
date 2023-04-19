@@ -38,9 +38,10 @@ This is the structure followed when using JSON-LD format and Schema:
             "@type": "Rating",
             "ratingValue": "from 0-5"
           },
-          "datePublished": "_Date-of-Review_",
+          "datePublished": "_Date-of-Review_", __This would be a TimeStamp__
           "reviewBody": "_Comment-Example_"
-        }
+        },
+        __More reviews...__
       ],
       "image": [
         {
@@ -50,9 +51,10 @@ This is the structure followed when using JSON-LD format and Schema:
             "identifier": "_WebId_"
           },
           "contentUrl": "_URL-Imagen_"
-        }
+        },
+        __More images...__
       ],
-      "dateCreated": "_Marker's-Creation-Date_"
+      "dateCreated": "_Marker's-Creation-Date_" __This would be a TimeStamp__
     }
   ]
 }
