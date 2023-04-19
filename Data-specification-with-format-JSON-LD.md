@@ -23,10 +23,10 @@ This is the structure followed when using JSON-LD format and Schema:
         "@type": "Person",
         "identifier": "_WebId_"
       },
-      "additionalType": "_Marker-Category_",
-      "latitude": "43.35302550278352",
-      "longitude": "-5.849442050492078",
-      "description": "_Marker-Description_",
+      "additionalType": "_Marker's-Category_",
+      "latitude": "_Marker's-Latitude_",
+      "longitude": "_Marker's-Longitude_",
+      "description": "_Marker's-Description_",
       "review": [
         {
           "@type": "Review",
@@ -36,10 +36,10 @@ This is the structure followed when using JSON-LD format and Schema:
           },
           "reviewRating": {
             "@type": "Rating",
-            "ratingValue": "_Value_"
+            "ratingValue": "_Review's-Value_"
           },
-          "datePublished": "_Date-of-Review_", __This would be a TimeStamp__
-          "reviewBody": "_Comment-Example_"
+          "datePublished": "_Review's-Date_", __This would be a TimeStamp__
+          "reviewBody": "_Review's-Comment_"
         },
         __More reviews...__
       ],
@@ -50,7 +50,7 @@ This is the structure followed when using JSON-LD format and Schema:
             "@type": "Person",
             "identifier": "_WebId_"
           },
-          "contentUrl": "_URL-Imagen_"
+          "contentUrl": "_Image's-URL_"
         },
         __More images...__
       ],
