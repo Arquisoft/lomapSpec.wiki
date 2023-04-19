@@ -36,7 +36,7 @@ This is the structure followed when using JSON-LD format and Schema:
           },
           "reviewRating": {
             "@type": "Rating",
-            "ratingValue": "from 0-5"
+            "ratingValue": "_Value_"
           },
           "datePublished": "_Date-of-Review_", __This would be a TimeStamp__
           "reviewBody": "_Comment-Example_"
