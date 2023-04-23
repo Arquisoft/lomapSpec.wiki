@@ -6,6 +6,7 @@ This is the structure followed using JSON format:
   {
     "id":"(generación aleatoria de carácteres, default map is 1)",
     "name":"Mapa vuelta al mundo",
+    "author": "(webId of the creator)"
     "locations":[
       {
         "id":"(generación aleatoria de carácteres)",
