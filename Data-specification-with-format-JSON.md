@@ -26,7 +26,7 @@ This is the structure followed using JSON format:
         "reviewScores":[
           {
             "author":"webId of the person who comments",
-            "score":"from 0-10",
+            "score":"from 0-5",
             "date": "1679832611",//timesamp of the comment
           }
         ],
